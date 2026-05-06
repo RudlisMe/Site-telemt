@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Telemt Installer — собственный Telegram proxy без терминала</title>
+  <meta name="description" content="Бесплатное iOS-приложение для установки и управления Telemt MTProxy на вашем VPS. Создавайте пользователей и делитесь Telegram proxy-ссылками без работы с терминалом." />
+  <meta name="theme-color" content="#F8FAFF" />
+  <meta property="og:title" content="Telemt Installer — Telegram proxy без терминала" />
+  <meta property="og:description" content="Установите Telemt MTProxy на собственный VPS через простой iOS-интерфейс." />
+  <meta property="og:image" content="og-image.jpg" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Telemt Installer">
+        <img src="assets/images/app-icon-dark-180.png" alt="Telemt Installer icon" />
+        <span>Telemt Installer</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#features" data-i18n="nav_features">Возможности</a>
+        <a href="#how" data-i18n="nav_how">Как работает</a>
+        <a href="#telemt">Telemt</a>
+        <a href="#faq">FAQ</a>
+        <a href="#support" data-i18n="nav_support">Поддержка</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" aria-label="Language switcher">
+          <button class="active" data-lang="ru">RU</button>
+          <button data-lang="en">EN</button>
+        </div>
+        <a class="btn btn-small btn-primary" href="#download" data-i18n="download_short">Скачать</a>
+      </div>
+      <button class="menu-btn" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu">
+      <a href="#features" data-i18n="nav_features">Возможности</a>
+      <a href="#how" data-i18n="nav_how">Как работает</a>
+      <a href="#telemt">Telemt</a>
+      <a href="#faq">FAQ</a>
+      <a href="#support" data-i18n="nav_support">Поддержка</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-pad">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span><b data-i18n="hero_eyebrow">Бесплатное iOS-приложение</b></div>
+          <h1 data-i18n="hero_title">Собственный Telegram proxy без терминала</h1>
+          <p class="lead" data-i18n="hero_text">Telemt Installer помогает установить и управлять Telemt MTProxy на вашем VPS через простой iOS-интерфейс. Введите данные сервера, нажмите Install и получите готовую Telegram-ссылку.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#download" data-i18n="cta_appstore">Скачать в App Store</a>
+            <a class="btn btn-secondary" href="#how" data-i18n="cta_how">Как это работает</a>
+          </div>
+          <div class="badges">
+            <span data-i18n="badge_free">Бесплатно</span>
+            <span data-i18n="badge_ios">Для iOS</span>
+            <span>Powered by Telemt</span>
+            <span data-i18n="badge_no_terminal">Без Terminal</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="route-line"></div>
+          <div class="node node-vps"><span>VPS</span></div>
+          <div class="app-card">
+            <img src="assets/images/app-logo-light-no-bg.webp" alt="Telemt Installer logo" />
+          </div>
+          <div class="paper-plane" aria-hidden="true">✈</div>
+          <div class="status s1">Connected</div>
+          <div class="status s2">Installed</div>
+          <div class="status s3">Link ready</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container compact-card section-gap reveal" id="problem">
+      <div class="section-head left">
+        <p class="kicker" data-i18n="problem_kicker">Задача</p>
+        <h2 data-i18n="problem_title">Telemt мощный, но установка требует терминала</h2>
+        <p data-i18n="problem_text">Оригинальный Telemt устанавливается через командную строку: нужно подключаться к VPS, запускать install-скрипт, задавать параметры и получать Telegram-ссылку вручную. Telemt Installer делает этот процесс понятным для обычного пользователя.</p>
+      </div>
+      <div class="mini-grid three">
+        <article><i>⌘</i><h3 data-i18n="pain_1_title">Нужен SSH и терминал</h3><p data-i18n="pain_1_text">Не каждый пользователь хочет работать с командами.</p></article>
+        <article><i>⚙</i><h3 data-i18n="pain_2_title">Много параметров</h3><p data-i18n="pain_2_text">Порт, TLS-домен, secret, режимы proxy и пользователи.</p></article>
+        <article><i>🔗</i><h3 data-i18n="pain_3_title">Ссылки вручную</h3><p data-i18n="pain_3_text">Нужно правильно получить и отправить proxy-ссылку.</p></article>
+      </div>
+    </section>
+
+    <section class="container section-gap" id="features">
+      <div class="section-head reveal">
+        <p class="kicker" data-i18n="features_kicker">Возможности</p>
+        <h2 data-i18n="features_title">Все действия — в приложении</h2>
+        <p data-i18n="features_text">Введите данные VPS, установите Telemt, создайте пользователей и делитесь готовыми Telegram-ссылками.</p>
+      </div>
+      <div class="feature-grid reveal">
+        <article><i>☁</i><h3 data-i18n="feature_1_title">Подключение к VPS</h3><p data-i18n="feature_1_text">IP-адрес, root-логин и пароль — без ручного SSH.</p></article>
+        <article><i>⚡</i><h3 data-i18n="feature_2_title">Установка Telemt</h3><p data-i18n="feature_2_text">Автоматизация установки без ввода команд.</p></article>
+        <article><i>👥</i><h3 data-i18n="feature_3_title">Proxy-пользователи</h3><p data-i18n="feature_3_text">Отдельные пользователи для людей или групп.</p></article>
+        <article><i>✈</i><h3 data-i18n="feature_4_title">Telegram-ссылки</h3><p data-i18n="feature_4_text">Готовые ссылки подключения и быстрая отправка.</p></article>
+      </div>
+    </section>
+
+    <section class="container section-gap" id="how">
+      <div class="workflow reveal">
+        <div>
+          <p class="kicker" data-i18n="how_kicker">Как это работает</p>
+          <h2 data-i18n="how_title">От VPS до Telegram-ссылки за несколько шагов</h2>
+        </div>
+        <div class="steps">
+          <article><b>1</b><span data-i18n="step_1">Подготовьте VPS</span></article>
+          <article><b>2</b><span data-i18n="step_2">Введите IP и root-доступ</span></article>
+          <article><b>3</b><span data-i18n="step_3">Нажмите Install</span></article>
+          <article><b>4</b><span data-i18n="step_4">Создайте пользователя</span></article>
+          <article><b>5</b><span data-i18n="step_5">Поделитесь ссылкой</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section section-gap" id="telemt">
+      <div class="container dark-grid reveal">
+        <div>
+          <p class="kicker cyan">Powered by Telemt</p>
+          <h2 data-i18n="telemt_title">Работает на open-source Telemt</h2>
+          <p data-i18n="telemt_text">Telemt Installer использует open-source проект Telemt — MTProxy-сервер для Telegram, написанный на Rust + Tokio. Приложение переносит технический сценарий установки и управления в понятный интерфейс.</p>
+          <a class="btn btn-light" href="https://github.com/telemt/telemt/tree/main" target="_blank" rel="noopener" data-i18n="telemt_cta">Открыть GitHub проекта</a>
+        </div>
+        <div class="dark-visual" aria-hidden="true">
+          <img src="assets/images/app-icon-dark-512.webp" alt="" />
+          <div class="diagram-card d1">iOS App</div>
+          <div class="diagram-card d2">VPS</div>
+          <div class="diagram-card d3">Telemt</div>
+          <div class="diagram-card d4">Telegram</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section-gap reveal">
+      <div class="mini-grid three platform-grid">
+        <article><i>💙</i><h3 data-i18n="free_title">Бесплатно</h3><p data-i18n="free_text">Без подписок и тарифов. Нужен только ваш VPS.</p></article>
+        <article><i>📱</i><h3 data-i18n="ios_title">iOS сейчас</h3><p data-i18n="ios_text">Первая версия приложения будет доступна для iPhone.</p></article>
+        <article><i>💻</i><h3 data-i18n="mac_title">macOS позже</h3><p data-i18n="mac_text">В будущем планируется версия для компьютера.</p></article>
+      </div>
+    </section>
+
+    <section class="container section-gap" id="faq">
+      <div class="section-head reveal">
+        <p class="kicker">FAQ</p>
+        <h2 data-i18n="faq_title">Частые вопросы</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary data-i18n="faq_1_q">Что нужно для работы приложения?</summary><p data-i18n="faq_1_a">Собственный VPS, IP-адрес сервера, root-логин и пароль.</p></details>
+        <details><summary data-i18n="faq_2_q">Нужно ли работать с терминалом?</summary><p data-i18n="faq_2_a">Нет. Идея приложения — заменить ручные команды понятными действиями в интерфейсе.</p></details>
+        <details><summary data-i18n="faq_3_q">Telemt Installer предоставляет proxy-сервер?</summary><p data-i18n="faq_3_a">Нет. Пользователь использует свой VPS, а приложение помогает установить и настроить Telemt.</p></details>
+        <details><summary data-i18n="faq_4_q">Можно ли поделиться proxy-ссылкой?</summary><p data-i18n="faq_4_a">Да. После создания пользователя можно получить ссылку и отправить ее другим людям.</p></details>
+        <details><summary data-i18n="faq_5_q">Приложение платное?</summary><p data-i18n="faq_5_a">Нет, приложение бесплатное.</p></details>
+      </div>
+    </section>
+
+    <section class="container final-cta section-gap reveal" id="download">
+      <img src="assets/images/app-icon-light-180.png" alt="Telemt Installer icon" />
+      <div>
+        <h2 data-i18n="final_title">Запустите собственный Telegram proxy без терминала</h2>
+        <p data-i18n="final_text">Скачайте Telemt Installer в App Store, подключите VPS и получите готовую Telegram-ссылку в несколько шагов.</p>
+      </div>
+      <div class="final-actions">
+        <a class="btn btn-primary" href="#" data-i18n="cta_appstore">Скачать в App Store</a>
+        <a class="btn btn-secondary" id="support" href="#" data-i18n="telegram_channel">Telegram-канал</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Telemt Installer</span>
+      <div><a href="https://github.com/telemt/telemt/tree/main" target="_blank" rel="noopener">GitHub</a><a href="#">Privacy</a><a href="#support">Telegram</a></div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
